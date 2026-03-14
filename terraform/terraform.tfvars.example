@@ -1,0 +1,11 @@
+aws_region  = "us-east-1"
+alert_email = "your-team@example.com"
+
+# Feature flags
+enable_macie             = true
+enable_auto_remediation  = true
+
+# Config
+required_tags                 = ["Environment", "ManagedBy", "Project"]
+config_delivery_frequency     = "TwentyFour_Hours"
+cloudtrail_log_retention_days = 365
